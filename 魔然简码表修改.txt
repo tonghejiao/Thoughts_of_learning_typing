@@ -5,7 +5,7 @@
 # vim命令
 # 删除4码单字
 g/^.\t[a-zA-Z]\{4}$/d
-g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\)$/d
+g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\)$/d
 #新增
 八音	bayf
 表音	bcyf
@@ -439,5 +439,7 @@ g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\)$/d
 油	ybd
 验	yjm
 盐	yjm
+几	ji
+极	ji
 所以	sy
 所有	sy
