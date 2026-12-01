@@ -2,10 +2,33 @@
 梳	uum
 挤	jif
 疾	jib
+包	bk
+脱	to
+身	uf
+变	bm
+椅	yim
+坐	zo
+股	gu
+向	xd
+沿	yjd
+近	jn
+脚	jc
+陷	xme
+粪	ffm
+命	my
+夜	ye
+棵	ke
+躲	do
+惊	jy
+丛	cs
+单	dj
+气	qi
+沙	ua
+爪	vw
 # vim命令
 # 删除4码单字
 g/^.\t[a-zA-Z]\{4}$/d
-g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\)$/d
+g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\|b\|b\t.*\|ba\)$/d
 #新增
 八音	bayf
 表音	bcyf
@@ -443,3 +466,7 @@ g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\)$/d
 极	ji
 所以	sy
 所有	sy
+不	b	buad
+把	b
+吧	ba
+拔	ba
