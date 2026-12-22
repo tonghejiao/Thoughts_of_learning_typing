@@ -2,16 +2,10 @@
 梳	uum
 挤	jif
 疾	jib
-包	bk
 脱	to
-身	uf
-变	bm
 椅	yim
-坐	zo
 股	gu
-向	xd
 沿	yjd
-近	jn
 脚	jc
 陷	xme
 粪	ffm
@@ -21,14 +15,15 @@
 躲	do
 惊	jy
 丛	cs
-单	dj
-气	qi
 沙	ua
 爪	vw
+背	bz
+根	gf
+穿	i
 # vim命令
 # 删除4码单字
 g/^.\t[a-zA-Z]\{4}$/d
-g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\|b\|b\t.*\|ba\)$/d
+g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\|b\|ba\|bk\|bm\|uf\|xd\|jn\|dj\|jw\|qi\|ru\|zo\|rg\|uu\|uia\|xdy\|q\|w\|r\|t\|y\|u\|i\|p\|a\|s\|d\|f\|g\|h\|j\|k\|l\|z\|x\|c\|v\|n\|m\)\(\t.*\)\?$/d
 #新增
 八音	bayf
 表音	bcyf
@@ -436,9 +431,6 @@ g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\|b\|b\t
 亿	yiry
 㑊	yiry
 酱	jdyx
-而	e
-二	e
-儿	er
 得	de
 地	de
 到	dk
@@ -466,7 +458,114 @@ g/^.*\t\(e\|er\|de\|dk\|ui\|liw\|biz\|yrk\|xn\|ve\|vid\|ybd\|yjm\|sy\|ji\|b\|b\t
 极	ji
 所以	sy
 所有	sy
-不	b	buad
-把	b
 吧	ba
 拔	ba
+报	bk
+包	bk
+边	bm
+变	bm
+深	uf
+身	uf
+想	xd
+向	xd
+翔	xdy
+相当于	xdy
+详	xdy
+进	jn
+近	jn
+今	jn
+但	dj
+单	dj
+家	jw
+加	jw
+起	qi
+清楚	qi
+气	qi
+如	ru
+入	ru
+做	zo
+坐	zo
+作	zo
+如果	rg
+仍	rg
+扔	rg
+书	uu
+试试	uu
+树	uu
+十	uia
+士	uia
+去	q	quts
+其	q
+前	q
+我	w	wopd
+为	w	wzdd
+无	w
+而	e
+二	e
+儿	e
+人	r	rfpd
+认	r
+让	r
+他	t	tary
+它	t	tabb
+她	t
+一	y	yiaa
+又	y	ybad
+有	y
+是	u	uiop
+试	u	uiyu
+说	u
+出	i	iuck
+称	i	ighe
+成	i
+平	p	pyaa
+片	p
+篇	p
+啊	a	aaka
+爱	a
+按	a
+三	s	sjaa
+时	s
+思	s
+的	d	debu
+大	d	daad
+对	d
+发	f	fafd
+非	f	fzaa
+分	f
+个	g	gera
+感觉	g
+过	g
+和	h	hehk
+还是	h
+好	h
+就	j	jqyj
+觉得	j
+几	j
+可	k	kedk
+可以	k
+看	k
+了	l	leaa
+来	l
+路	l
+在	z	zlut
+子	z
+走	z
+小	x	xcad
+像	x	xdrx
+下	x
+才	c	clap
+次	c	cidq
+从	c
+这	v	vezw
+之	v	vidd
+中	v
+不	b	buad
+把	b
+变	b
+你	n	nire
+哪	n
+年	n
+没	m	mzdu
+没有	m
+吗	m
